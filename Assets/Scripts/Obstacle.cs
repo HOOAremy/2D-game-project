@@ -1,5 +1,5 @@
 using UnityEngine;
-
+//hi
 public class Obstacle : MonoBehaviour
 {
     public float minSize = 0.7f;
